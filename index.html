@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Weather Dashboard</h1>
+            <p>Check the current weather and forecast for any city</p>
+        </header>
+        
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Enter city name">
+            <button id="search-button">Search</button>
+        </div>
+        
+        <div class="error-message" id="error-message">
+            City not found. Please try again.
+        </div>
+        
+        <div class="loader" id="loader"></div>
+        
+        <div class="weather-container" id="weather-container">
+            <div class="current-weather">
+                <div class="city-info">
+                    <h2 class="city-name" id="city-name">New York</h2>
+                    <p class="date" id="date">Monday, April 15</p>
+                </div>
+                
+                <div class="weather-info">
+                    <img class="weather-icon" id="weather-icon" src="" alt="Weather icon">
+                    <p class="temperature" id="temperature">25°C</p>
+                    <p class="weather-description" id="weather-description">Sunny</p>
+                </div>
+            </div>
+            
+            <div class="weather-details">
+                <div class="detail-item">
+                    <p class="detail-label">Feels Like</p>
+                    <p class="detail-value" id="feels-like">27°C</p>
+                </div>
+                <div class="detail-item">
+                    <p class="detail-label">Humidity</p>
+                    <p class="detail-value" id="humidity">65%</p>
+                </div>
+                <div class="detail-item">
+                    <p class="detail-label">Wind</p>
+                    <p class="detail-value" id="wind">12 km/h</p>
+                </div>
+                <div class="detail-item">
+                    <p class="detail-label">Pressure</p>
+                    <p class="detail-value" id="pressure">1012 hPa</p>
+                </div>
+            </div>
+            
+            <div class="forecast-container">
+                <h3 class="forecast-title">5-Day Forecast</h3>
+                <div class="forecast-cards" id="forecast-cards">
+                    <!-- Forecast cards will be inserted here dynamically -->
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
